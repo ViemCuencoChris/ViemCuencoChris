@@ -1,21 +1,15 @@
 # Hi, I'm Viem 👋
 
 🚀 Aspiring Full-Stack Developer and cybersecurity specialist
-💻 I build modern and responsive websites  
-📚 Currently learning JavaScript & Python  
+💻 I build projects to learn more
+📚 Currently learning JavaScript, Python, and Java  
 
 ## 🛠️ Tech Stack
 - HTML
 - CSS
 - JavaScript
 - Python
-
-## 📌 Projects
-🔹 Landing Page Website  
-🔹 Portfolio Website  
-🔹 Animated UI Components  
-🔹 Python
+- Java
 
 ## 🎯 Goals
-- Become a full-stack web developer
-- Learn Cybersecurity
+- Become a professional and resilient programmer
